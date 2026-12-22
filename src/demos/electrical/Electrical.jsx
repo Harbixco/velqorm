@@ -790,7 +790,7 @@ const runInit = () => {
 
               <article className="service-card reveal stagger-4">
                 <div className="service-image-box">
-                  <img src="/electrical/assets/images/service-rewire.jpg" alt="Knob and tube copper rewiring" className="service-image" loading="lazy" />
+                  <img src="/electrical/assets/images/service-panel.jpg" alt="Knob and tube copper rewiring" className="service-image" loading="lazy" />
                   <span className="service-badge">Code Safety</span>
                 </div>
                 <div className="service-content">

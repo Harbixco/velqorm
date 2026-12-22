@@ -142,15 +142,6 @@ export const INDUSTRIES = [
 
 export const PORTFOLIO_WORKS = [
   {
-    id: 'personal-injury',
-    client: 'Velqorm Personal Injury Counsel',
-    projectName: 'Personal Injury',
-    industry: 'Legal & Professional',
-    result: '#1 Local Google 3-Pack',
-    image: '/demos/personal-injury/images/attorney-hero.jpg',
-    demoUrl: '/demos/personal-injury',
-  },
-  {
     id: 'dental-care',
     client: 'Apex Dental Care',
     projectName: 'Apex Dental',
@@ -158,15 +149,6 @@ export const PORTFOLIO_WORKS = [
     result: '2.4x Inbound Bookings',
     image: '/demos/dental-care/images/dental-preview.jpg',
     demoUrl: '/dental-care',
-  },
-  {
-    id: 'plumbing-services',
-    client: 'Apex Plumbing & Mechanical',
-    projectName: 'Apex Plumbing',
-    industry: 'Home Services',
-    result: 'Consistent Weekly Lead Volume',
-    image: '/demos/plumbing-services/images/plumbing-preview.jpg',
-    demoUrl: '/plumbing-services',
   },
   {
     id: 'auto-repair',
@@ -187,22 +169,22 @@ export const PORTFOLIO_WORKS = [
     demoUrl: '/contractor',
   },
   {
-    id: 'towing-company',
-    client: 'Velqorm Towing & Recovery',
-    projectName: 'Towing & Roadside',
-    industry: 'Automotive & Emergency Services',
-    result: 'Fast 24/7 Dispatch Booking',
-    image: '/towing-company/images/hero-tow-truck.webp',
-    demoUrl: '/towing-company',
+    id: 'cleaning',
+    client: 'Velqorm Cleaning Services',
+    projectName: 'Cleaning Services',
+    industry: 'Residential & Commercial',
+    result: '3.1x Recurring Bookings',
+    image: '/cleaning/assets/images/hero-cleaner.jpg',
+    demoUrl: '/cleaning',
   },
   {
-    id: 'tree-removal',
-    client: 'Velqorm Professional Tree Removal',
-    projectName: 'Tree Removal & Care',
-    industry: 'Landscaping & Tree Services',
-    result: '3.8x Local Inbound Quotes',
-    image: '/tree-removal/images/tree-trimming.webp',
-    demoUrl: '/tree-removal/',
+    id: 'electrical',
+    client: 'Velqorm Electrical Services',
+    projectName: 'Electrical Services',
+    industry: 'Home & Commercial Services',
+    result: '2.8x Service Requests',
+    image: '/electrical/assets/images/elec-hero.jpg',
+    demoUrl: '/electrical',
   },
 ];
 
